@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Config with secrets
+config/local.yaml
+.env
+
+# Data
+data/*.json
+!data/.gitkeep
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
