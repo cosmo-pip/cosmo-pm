@@ -33,11 +33,6 @@ Morning ping with:
 - Flag UI changes
 - Build comparison library
 
-### 📢 Feedback Aggregator
-- Watch Discord/support channels for UI bug mentions
-- Auto-create tickets with context
-- Dedupe similar reports
-
 ### 📁 Asset Library
 - Index of Figma files, icons, brand assets
 - Quick search via Slack/command
@@ -68,7 +63,6 @@ cosmo-pm/
 │   │   ├── digest.ts       # Daily/weekly digest
 │   │   ├── review.ts       # Review queue management
 │   │   ├── competitive.ts  # Competitor monitoring
-│   │   ├── feedback.ts     # Feedback aggregation
 │   │   └── standup.ts      # Async standups
 │   ├── watchers/
 │   │   ├── figma.ts        # Figma change detection

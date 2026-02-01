@@ -30,13 +30,6 @@
 - [ ] Notify design channel
 - [ ] Track change history
 
-### Feedback Aggregator
-- [ ] Monitor Discord #feedback channel
-- [ ] Extract UI bug mentions (keyword + context)
-- [ ] Check for duplicates
-- [ ] Auto-create DES tickets
-- [ ] React with 🎫 when ticketed
-
 ### PR Preview Notifier
 - [ ] Watch GitHub webhooks (or poll deploy status)
 - [ ] Detect Vercel/Netlify preview URLs
@@ -110,10 +103,9 @@ As it grows, can extract to standalone service.
 
 1. **Handoff workflow** — highest impact, manual process today
 2. **Daily digest** — quick win, useful immediately
-3. **Feedback aggregator** — reduces missed bug reports
-4. **Design review queue** — prevents stale reviews
-5. **Figma watcher** — nice to have
-6. **Asset library** — convenience feature
-7. **Standup bot** — team of 2 may not need formal standups
-8. **Competitive intel** — low urgency but valuable over time
-9. **PR preview notifier** — depends on eng deploy process
+3. **Design review queue** — prevents stale reviews
+4. **Figma watcher** — nice to have
+5. **Asset library** — convenience feature
+6. **Standup bot** — team of 2 may not need formal standups
+7. **Competitive intel** — low urgency but valuable over time
+8. **PR preview notifier** — depends on eng deploy process
