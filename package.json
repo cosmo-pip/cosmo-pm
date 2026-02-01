@@ -1,0 +1,27 @@
+{
+  "name": "cosmo-pm",
+  "version": "0.1.0",
+  "description": "Design team workflow automation for Venice",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "check-handoffs": "ts-node scripts/check-handoffs.ts",
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "linear",
+    "design",
+    "workflow",
+    "automation"
+  ],
+  "author": "Cosmo Pip",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  }
+}
